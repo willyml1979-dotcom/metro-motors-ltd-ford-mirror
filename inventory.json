@@ -1,10 +1,16 @@
 {
   "dealership": "Metro Motors Ltd Ford",
-  "generated_at": "2026-11-18T22:35:08",
-  "vehicle_count": 63,
+  "generated_at": "2026-12-10T20:12:45",
+  "vehicle_count": 62,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Used2014\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTFW1ET6EKF58514",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/5e1eec33a852.html",
+      "condition": "used"
+    },
     {
       "name": "Used2018\n\t\t\t\t\t\t\t\tFord",
       "vin": "MAJ6P1UL5JC227853",
@@ -12,27 +18,21 @@
       "condition": "used"
     },
     {
-      "name": "Used2018\n\t\t\t\t\t\t\t\tFord",
-      "vin": "MAJ6P1ULXJC238332",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/6958a7f53e9f.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2019\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FM5K8HT4KGA14213",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/bfc9eee307e9.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2019\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTYR2CM2KKB03964",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/6ecbb8e63d58.html",
+      "name": "Used2018\n\t\t\t\t\t\t\t\tHyundai",
+      "vin": "5NPE34AF6JH684497",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/230b40300230.html",
       "condition": "used"
     },
     {
       "name": "Used2020\n\t\t\t\t\t\t\t\tFord",
       "vin": "MAJ6S3KL8LC328319",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/3b5df2a43635.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2020\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTER4FH6LLA16402",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/017f68a272a7.html",
       "condition": "used"
     },
     {
@@ -55,12 +55,6 @@
     },
     {
       "name": "Used2022\n\t\t\t\t\t\t\t\tFord",
-      "vin": "MAJ6S3JL6NC460578",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/0ab577e2b27d.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2022\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FMCU9G6XNUB79711",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/d8e07755a63a.html",
       "condition": "used"
@@ -69,6 +63,12 @@
       "name": "Used2022\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FMCU9J90NUB02154",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/963b4b1e7035.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2022\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FMCU9J9XNUB02601",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/0ac1969190ae.html",
       "condition": "used"
     },
     {
@@ -91,20 +91,26 @@
     },
     {
       "name": "Used2022\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTEW1EP2NFC02388",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/15b99c9042f4.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2022\n\t\t\t\t\t\t\t\tFord",
       "vin": "3FMTK4SX3NMA50920",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/9c3589462a66.html",
       "condition": "used"
     },
     {
-      "name": "Used2023\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FMCU0E10PUA55663",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/7dd9ecea954f.html",
+      "name": "Used2022\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTER4FH2NLD43690",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/bcdf809365a7.html",
       "condition": "used"
     },
     {
       "name": "Used2023\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FMCU9NA6PUA78613",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/d7a7f84e388f.html",
+      "vin": "1FTBW3XK6PKB07049",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/49437cb20ea8.html",
       "condition": "used"
     },
     {
@@ -117,6 +123,18 @@
       "name": "Used2023\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FTEW1EP0PKD37444",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/ec15c2382671.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2023\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTEW1EP3PFC32700",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/145609b78978.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2023\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTFW1E89PFC87598",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/93d238a5c13b.html",
       "condition": "used"
     },
     {
@@ -133,26 +151,8 @@
     },
     {
       "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FMDE8BH6RLA77922",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/9c98b1a55295.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FTFW1RG1RFA22856",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/8c72a87defe5.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTEW2LP2RFC20050",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/f50b066c4e7e.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
-      "vin": "3FTTW8M34RRB58076",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/0d5fab52d3df.html",
       "condition": "used"
     },
     {
@@ -163,20 +163,14 @@
     },
     {
       "name": "Used2025\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FMWK8GC4SGB75683",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/432ec80411d7.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2025\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTFW3L81SKE14830",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/5c61ca32b811.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2025\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FTVW3LK6SWG22461",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/1514424000df.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2025\n\t\t\t\t\t\t\t\tNissan",
+      "vin": "JN8BT3DD1SW471268",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/used/b340a5793b42.html",
       "condition": "used"
     },
     {
