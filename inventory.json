@@ -1,6 +1,6 @@
 {
   "dealership": "Metro Motors Ltd Ford",
-  "generated_at": "2026-12-10T20:12:45",
+  "generated_at": "2026-12-10T20:30:53",
   "vehicle_count": 62,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -199,12 +199,6 @@
     },
     {
       "name": "New2026\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FMWK8JC6TGC09178",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/d220ad47564a.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FTFW5L87TFA36728",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/8d7cb64ffbc6.html",
       "condition": "new"
@@ -225,12 +219,6 @@
       "name": "New2026\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FTEW3LP9TKD68166",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/59fdcd02fc15.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTFW3L88TKD32840",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/ba5d6b33c712.html",
       "condition": "new"
     },
     {
@@ -265,6 +253,12 @@
     },
     {
       "name": "New2026\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTFW5LD0TFB57386",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/415858051133.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FA6P8THXT5112937",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/941f8790c21b.html",
       "condition": "new"
@@ -273,6 +267,12 @@
       "name": "New2026\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FA6P8CF3T5407750",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/932430343a95.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FA6P8TH2T5126296",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/a43a4c6a44b7.html",
       "condition": "new"
     },
     {
@@ -300,9 +300,15 @@
       "condition": "new"
     },
     {
-      "name": "New2026\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FDFF5GN8TDA00229",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/82d1fac83eee.html",
+      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
+      "vin": "3FMCR9BN4VRE04440",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/eb7cf921001b.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FMJK1M86VEA41212",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/a659689637f7.html",
       "condition": "new"
     },
     {
@@ -319,8 +325,14 @@
     },
     {
       "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FMUK8HH0VGA17492",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/6b5b1b50b8bd.html",
+      "vin": "1FTFW5L87VFA18751",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/4e7ad80fc7ce.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTFW4L84VFA16630",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/0287c3f67f71.html",
       "condition": "new"
     },
     {
@@ -331,20 +343,14 @@
     },
     {
       "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FDPF7DX1VDF06641",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/4fc485fb1ac4.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FDPF7DX6VDF06585",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/c1bc50d4ee2a.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FT8W3BMXVEC54537",
       "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/9f27d26f320c.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
+      "vin": "2FT8W3BM3VBA05654",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/33ddca7bbfd9.html",
       "condition": "new"
     },
     {
@@ -367,14 +373,8 @@
     },
     {
       "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTBW3X84VKA08375",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/0c3115f3db1b.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTBW9CM5VKA11243",
-      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/c7c199e78321.html",
+      "vin": "1FTBR1C89VKA42040",
+      "url": "https://willyml1979-dotcom.github.io/metro-motors-ltd-ford-mirror/new/96d77f94dd0a.html",
       "condition": "new"
     }
   ]
